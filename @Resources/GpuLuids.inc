@@ -1,0 +1,3 @@
+﻿[Variables]
+IntelLuid=luid_0x00000000_0x00011b02
+NvidiaLuid=luid_0x00000000_0x00011ec5
