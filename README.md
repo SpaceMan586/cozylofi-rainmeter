@@ -1,6 +1,10 @@
 # CozyLofi — Dark Teal Glass & Neon HUD Rainmeter Suite
 
+![CozyLofi Desktop Preview](assets/preview.png)
+
 A lightweight, containerless dark-teal glassmorphism + neon HUD Rainmeter skin suite for Windows 11, inspired by the *Hello World!* pixel developer desk aesthetic (Electric Cyan `#4DE6F2`, Neon Pink `#FF3B8D`, Acid Lime `#9EF054`, Cyber Yellow `#F5DC6B`).
+
+> The matching 1080p wallpaper is included at [`assets/wallpaper.png`](assets/wallpaper.png).
 
 ## Included Widgets
 
